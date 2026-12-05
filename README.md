@@ -22,3 +22,11 @@ export R2_SECRET_ACCESS_KEY="your_secret_key"
 ```
 python3 r2_upload.py /path/to/your/file.fileext my-new-test-bucket --key releases/v1.0.0/firmware.bin
 ```
+## Generating presigned url
+```
+python3 r2_purl.py my-new-test-bucket --key releases/v1.0.0/firmware.bin
+```
+OR (the link will expire after 24 hours)
+```
+python3 r2_purl.py my-new-test-bucket --key releases/v1.0.0/firmware.bin --expires 86400
+```
